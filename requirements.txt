@@ -1,0 +1,13 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Optional: For JavaScript-heavy pages
+selenium>=4.15.0
+
+# Alternative: Playwright (recommended for modern web scraping)
+playwright>=1.40.0
+
+# PDF to Markdown conversion
+pdfplumber>=0.11.0
+pypdf>=6.0.0
